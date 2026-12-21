@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Mind Hunter</string>
+    <string name="app_tagline">Offline Detective Investigation</string>
+    <string name="nav_hq">HQ</string>
+    <string name="nav_cases">Cases</string>
+    <string name="nav_board">Board</string>
+    <string name="nav_profile">Profile</string>
+    <string name="settings_title">Settings</string>
+    <string name="tutorial_title">Field Manual</string>
+    <string name="reset_confirm_title">Reset All Progress?</string>
+    <string name="reset_confirm_body">This permanently erases your XP, rank, solved cases, investigation boards, notes, achievements, and refreshed case packs from this device.</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_reset">Reset Data</string>
+    <string name="action_confirm">Confirm</string>
+    <string name="action_close">Close</string>
+    <string name="offline_badge">100% OFFLINE · NO AI</string>
+</resources>
